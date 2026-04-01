@@ -1,0 +1,7 @@
+{
+  "name": "VML Hand Tracking Shooter",
+  "description": "A target shooting game controlled by hand gestures using MediaPipe and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
